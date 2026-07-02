@@ -8,16 +8,6 @@ A small Flutter app where you pick a car's body color, rim style, and interior t
 
 ![Car Builder app screenshot](screenshots/app_screenshot.png)
 
-## How to run it
-
-1. Install the Flutter SDK: https://docs.flutter.dev/get-started/install
-2. From the project folder:
-   ```
-   flutter pub get
-   flutter run
-   ```
-   (pick any connected device/emulator when prompted, or run `flutter run -d chrome` for the web build)
-
 ## The 3 properties I demoed on `AnimatedContainer`
 
 Code: [`lib/car_builder_screen.dart`](lib/car_builder_screen.dart), in `_buildCarPreview()`.
